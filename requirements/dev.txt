@@ -1,0 +1,11 @@
+# ulid/requirements/dev.txt
+#
+# Requirements for using developing package.
+
+-r base.txt
+
+bumpversion==0.5.3
+mypy==0.540
+pylint==1.7.4
+safety==1.6.1
+bandit==1.4.0

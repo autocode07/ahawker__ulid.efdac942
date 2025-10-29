@@ -1,0 +1,13 @@
+# ulid/requirements/test.txt
+#
+# Requirements for executing the test suite.
+
+-r dev.txt
+
+coverage==4.4.1
+
+pytest==3.2.3
+pytest-benchmark==3.1.1
+pytest-cov==2.5.1
+pytest-mock==1.6.3
+pytest-pep8==1.0.6
